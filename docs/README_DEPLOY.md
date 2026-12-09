@@ -1,0 +1,1 @@
+GitHub Pages: configurar a origem da publicação como Deploy from a branch, branch agent-auth-poc, pasta /docs. O site usa Supabase Publishable key (não usar service_role). O agente local deve ser instalado e configurado separadamente.
