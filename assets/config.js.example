@@ -1,0 +1,2 @@
+// Copie para config.js e informe a chave Publishable do Supabase. Nunca use service_role aqui.
+window.APP_CONFIG={SUPABASE_URL:"https://kwappoyqcljcjscglcss.supabase.co",SUPABASE_ANON_KEY:"COLE_AQUI_A_CHAVE_PUBLISHABLE_DO_SUPABASE",AGENT_URL:"http://127.0.0.1:47831",AGENT_VERSION:"1.0.0"};
